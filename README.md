@@ -217,28 +217,6 @@ Through this project, the following concepts were implemented:
 
 ---
 
-## Screenshots
-
-### Dashboard
-
-```
-(Add dashboard screenshot here)
-```
-
-### Firebase Database
-
-```
-(Add Firebase screenshot here)
-```
-
-### ESP32 Hardware
-
-```
-(Add ESP32 setup image here)
-```
-
----
-
 ## Author
 
 **Carl Bedran**
@@ -251,6 +229,3 @@ GitHub: https://github.com/CarlBedran2003
 
 ---
 
-## License
-
-This project is available for educational and research purposes.
